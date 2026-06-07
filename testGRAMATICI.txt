@@ -1,0 +1,11 @@
+# Gramatica pentru limbajul a^n b^n 
+Variables
+ S
+Terminals
+ a
+ b
+Productions
+ S-aSb
+ S-e
+Start_symbol #test
+ S

@@ -1,0 +1,36 @@
+#Comentariu de test
+
+Alphabet
+  a
+  b
+  /
+  * #comentatiu la linie
+States
+ q0
+ q1
+Transitions
+ q0-/-q1
+ q0-a-q7 
+ q0-b-q7
+ q0-*-q7
+ q1-*-q2
+ q1-/-q7
+ q1-a-q7
+ q1-b-q7
+ q2-*-q3
+ q2-a-q2
+ q2-b-q2
+ q2-/-q2
+ q3-*-q3
+ q3-/-q4
+ q3-a-q2
+ q3-b-q2
+ q4-a-q7
+ q4-b-q7
+ q4-/-q7
+ q4-*-q7
+Initial_state
+ q0
+Final_states
+ q1
+

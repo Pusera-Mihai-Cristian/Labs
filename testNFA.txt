@@ -1,0 +1,17 @@
+# Accepta doar cuvinte formate din a si b care se termina in "ab"
+Alphabet
+ a
+ b
+States
+ q0
+ q1
+ q2
+Transitions
+ q0-a-q0 #com test
+ q0-b-q0 
+ q0-a-q1 
+ q1-b-q2 
+Initial_state
+ q0
+Final_states
+ q2

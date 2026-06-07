@@ -1,0 +1,4 @@
+Pentru a putea scrie un fisier text de test pentru emulatoare trebuie sa tinem cont de urmatoarele reguli
+-Comentariile incep cu #oriunde pe linie ,doar ca linia nu trebuie sa contina mai mult de un #
+-Sectiunile se scriu la inceput de rand
+-Contentul unei sectiuni trebuie sa fie decalat la dreapta cu un spatiu, fara a se folosii tab

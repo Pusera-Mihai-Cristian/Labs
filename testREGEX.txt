@@ -1,0 +1,15 @@
+Alphabet
+  a
+  b
+States
+  q0
+  q1
+Transitions
+  q0-a-q0
+  q0-b-q1
+  q1-b-q1
+  q1-a-q0
+Initial_state
+  q0
+Final_states
+  q1
